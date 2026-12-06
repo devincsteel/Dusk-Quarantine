@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --gothic-obsidian: #080709;
+    --gothic-ink: #040307;
+    --gothic-iron: #141117;
+    --gothic-iron-elevated: #1e1822;
+    --gothic-bronze: rgba(204, 174, 132, 0.36);
+    --gothic-bronze-bright: rgba(217, 155, 56, 0.85);
+    --gothic-bone: #eae2d6;
+    --gothic-ash: #a39788;
+    --gothic-crimson: #b91c1c;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #080709;
+    color: #eae2d6;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hybrid Gothic-Comic Plate: Slimmer Ink Borders, Lighter Shadows & Subtle Halftones */
+.gothic-plate {
+  position: relative;
+  background-color: rgba(15, 12, 20, 0.86);
+  backdrop-filter: blur(5px);
+  background-image:
+    radial-gradient(rgba(217, 155, 56, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(28, 22, 34, 0.86) 0%, rgba(12, 9, 16, 0.92) 100%);
+  background-size: 8px 8px, 100% 100%;
+  border: 1.5px solid #050408;
+  box-shadow:
+    inset 0 0 0 1px rgba(204, 174, 132, 0.24),
+    3px 3px 0 #040307;
+}
+
+.gothic-plate-soft {
+  position: relative;
+  background-color: rgba(15, 12, 20, 0.82);
+  backdrop-filter: blur(4px);
+  background-image:
+    linear-gradient(180deg, rgba(26, 20, 32, 0.84) 0%, rgba(11, 9, 15, 0.9) 100%);
+  border: 1.5px solid #050408;
+  box-shadow:
+    inset 0 0 0 1px rgba(196, 168, 128, 0.2),
+    2px 2px 0 #040307;
+}
+
+.gothic-plate-inset {
+  background-color: rgba(8, 6, 12, 0.82);
+  border: 1.5px solid #040307;
+  box-shadow:
+    inset 0 0 0 1px rgba(163, 151, 136, 0.14),
+    inset 0 1px 4px rgba(0, 0, 0, 0.72);
+}
+
+/* Subtle Spider-Verse Ben-Day Halftone Dot Accent */
+.gothic-grain {
+  background-image:
+    radial-gradient(rgba(217, 155, 56, 0.065) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(28, 22, 34, 0.88) 0%, rgba(12, 9, 16, 0.93) 100%);
+  background-size: 8px 8px, 100% 100%;
+}
+
+/* Comic-Inked Health Bar Halftone Trail & Crisp Ink Frame */
+.comic-bar-frame {
+  border: 1.5px solid #040307;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 245, 230, 0.14),
+    1.5px 1.5px 0 #040307;
+}
+
+.comic-halftone-trail {
+  background-color: #d99b38;
+  background-image: radial-gradient(rgba(10, 6, 12, 0.4) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+/* Spider-Verse Stepped 12fps Comic Onomatopoeia Pop Styling */
+.comic-pop-text {
+  font-family: var(--font-display);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  -webkit-text-stroke: 1.2px #040307;
+  paint-order: stroke fill;
+  text-shadow:
+    2px 2px 0 #040307,
+    -1px -1px 0 #040307;
+}
+
+/* Controller Spatial Focus Ring */
+[data-gp-active="true"] {
+  outline: 2px solid #e4b866 !important;
+  outline-offset: 1.5px;
+  box-shadow:
+    3px 3px 0 #040307,
+    0 0 12px rgba(217, 155, 56, 0.42) !important;
+  transform: translate(-1px, -1px);
+  transition: transform 80ms steps(2, end), box-shadow 80ms ease;
+}
+
+/* Custom thin dark comic-inked scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(14, 11, 15, 0.9);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(186, 156, 118, 0.42);
+  border: 1px solid #040307;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 155, 56, 0.8);
+}

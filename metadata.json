@@ -1,0 +1,6 @@
+{
+  "name": "Deadsector: 3D Zombie Roguelike",
+  "description": "A procedural 3D zombie survival roguelike featuring local co-op multiplayer and 20 unlockable survivors with unique powers and weapon loadouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
